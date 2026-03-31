@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dia Internacional da Mulher | Homenagem</title>
+    <style>
+        /* Estilização Geral */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fdf6ff;
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #8e44ad, #d87093);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        /* Seções */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #8e44ad;
+            border-bottom: 2px solid #f0d5ff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* Grid de Cards */
+        .grid-mulheres {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fffafa;
+            padding: 20px;
+            border-left: 5px solid #d87093;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #fdf0f5;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #d87093;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #333;
+            color: #fff;
+            margin-top: 50px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>8 de Março</h1>
+        <p>Celebrando a força, a resiliência e as conquistas das mulheres.</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h2>A Importância da Data</h2>
+            <p>O <strong>Dia Internacional da Mulher</strong> não é apenas uma data comemorativa, mas um marco na luta histórica por igualdade, justiça e direitos humanos. É um momento para refletir sobre o progresso alcançado e renovar o compromisso com a equidade de gênero em todos os espaços da sociedade.</p>
+        </section>
+
+        <section id="pilares">
+            <h2>O que celebramos?</h2>
+            <div class="grid-mulheres">
+                <div class="card">
+                    <h3>Liderança</h3>
+                    <p>Mulheres ocupando cargos de decisão e transformando o mercado de trabalho com visão e empatia.</p>
+                </div>
+                <div class="card">
+                    <h3>Ciência e Inovação</h3>
+                    <p>Grandes mentes femininas que revolucionaram a medicina, a tecnologia e a exploração espacial.</p>
+                </div>
+                <div class="card">
+                    <h3>Resiliência</h3>
+                    <p>A capacidade de superar barreiras históricas e lutar por um futuro mais justo para as próximas gerações.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="citacao">
+            <blockquote style="font-size: 1.5rem; text-align: center; color: #8e44ad; margin-top: 40px;">
+                "Onde quer que haja uma mulher, há uma força da natureza."
+            </blockquote>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Site em Homenagem ao Dia da Mulher</p>
+        <p>Criado com carinho para inspirar o mundo.</p>
+    </footer>
+
+</body>
+</html>
